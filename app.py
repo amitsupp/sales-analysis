@@ -59,11 +59,12 @@ if view.empty:
 
 # ---------- Headline numbers ----------
 revenue, profit, orders = view["revenue"].sum(), view["profit"].sum(), view["order_id"].nunique()
-k1, k2, k3, k4 = st.columns(4)
+k1, k2, k3, k4, k5 = st.columns(5)
 k1.metric("Revenue", f"${revenue:,.0f}")
 k2.metric("Profit", f"${profit:,.0f}")
 k3.metric("Profit margin", f"{profit / revenue:.1%}")
 k4.metric("Orders", f"{orders:,}")
+k5.metric("Average order value", f"${revenue / orders:,.2f}")
 
 # ---------- Charts ----------
 monthly = view.groupby(view["order_date"].dt.to_period("M").dt.to_timestamp())["revenue"].sum().reset_index()
