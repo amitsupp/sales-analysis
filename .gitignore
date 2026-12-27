@@ -1,0 +1,7 @@
+# Passwords - never upload these
+.env
+.streamlit/secrets.toml
+
+# Files Python creates by itself
+.venv/
+__pycache__/

@@ -1,0 +1,251 @@
+customer_id,customer_name,segment,region
+1,Diana Mehta,Consumer,West
+2,Asha Mehta,Consumer,North
+3,Julia Fischer,Consumer,West
+4,Ivan Fischer,Consumer,West
+5,Hana Jones,Corporate,North
+6,Emeka Lopez,Corporate,South
+7,Diana Haddad,Small Business,North
+8,Sam Jones,Consumer,West
+9,Chen Okafor,Consumer,East
+10,Omar Gupta,Consumer,North
+11,Ben Bose,Small Business,North
+12,Ben Adams,Consumer,West
+13,Diana Costa,Consumer,South
+14,Hana Gupta,Consumer,West
+15,Hana Okafor,Consumer,West
+16,Rosa Dubois,Consumer,West
+17,Asha Novak,Consumer,East
+18,George Lopez,Small Business,West
+19,Tara Haddad,Consumer,West
+20,Omar Evans,Small Business,East
+21,Hana Haddad,Corporate,West
+22,Priya Evans,Consumer,East
+23,Julia Haddad,Small Business,West
+24,Asha Dubois,Small Business,East
+25,Fatima Gupta,Small Business,West
+26,Tara Fischer,Small Business,West
+27,Lena Jones,Small Business,South
+28,Sam Haddad,Consumer,North
+29,Fatima Evans,Consumer,North
+30,Hana Fischer,Consumer,East
+31,Lena Haddad,Consumer,West
+32,Tara Ito,Consumer,East
+33,Tara Costa,Consumer,East
+34,Mateo Okafor,Small Business,North
+35,Diana Evans,Consumer,North
+36,Mateo Dubois,Corporate,North
+37,Lena Lopez,Consumer,North
+38,Julia Adams,Consumer,South
+39,Ben Haddad,Small Business,East
+40,Priya Khan,Small Business,North
+41,Emeka Dubois,Corporate,North
+42,Mateo Novak,Corporate,West
+43,Chen Khan,Consumer,West
+44,Kabir Adams,Consumer,North
+45,Mateo Fischer,Small Business,South
+46,Julia Mehta,Corporate,East
+47,Rosa Khan,Consumer,South
+48,Mateo Adams,Corporate,North
+49,Ben Costa,Consumer,South
+50,Asha Lopez,Corporate,West
+51,Lena Evans,Consumer,East
+52,Diana Novak,Small Business,West
+53,Nina Costa,Consumer,West
+54,Emeka Okafor,Small Business,West
+55,Ben Fischer,Consumer,South
+56,Omar Ito,Consumer,North
+57,Diana Okafor,Corporate,South
+58,Omar Lopez,Corporate,West
+59,Ben Khan,Consumer,West
+60,George Haddad,Consumer,West
+61,Tara Jones,Small Business,South
+62,Hana Lopez,Consumer,West
+63,Kabir Mehta,Corporate,East
+64,Omar Dubois,Corporate,East
+65,George Dubois,Consumer,North
+66,Chen Lopez,Corporate,North
+67,George Evans,Consumer,South
+68,George Adams,Small Business,North
+69,Diana Ito,Consumer,South
+70,Lena Gupta,Corporate,West
+71,Emeka Ito,Consumer,South
+72,Lena Okafor,Consumer,North
+73,Sam Dubois,Corporate,South
+74,Lena Adams,Consumer,North
+75,Ben Dubois,Consumer,East
+76,Kabir Fischer,Corporate,North
+77,Priya Mehta,Consumer,South
+78,Chen Novak,Consumer,East
+79,Julia Bose,Small Business,North
+80,Mateo Gupta,Small Business,East
+81,Emeka Costa,Consumer,North
+82,Priya Jones,Consumer,South
+83,Hana Novak,Consumer,North
+84,Quinn Adams,Small Business,South
+85,Emeka Jones,Small Business,North
+86,Kabir Novak,Small Business,South
+87,Rosa Ito,Consumer,West
+88,Sam Costa,Consumer,South
+89,Diana Lopez,Small Business,West
+90,Lena Khan,Corporate,West
+91,Fatima Ito,Corporate,North
+92,Nina Bose,Small Business,North
+93,Nina Dubois,Corporate,North
+94,Asha Okafor,Consumer,East
+95,Quinn Ito,Small Business,West
+96,Asha Ito,Consumer,South
+97,Fatima Fischer,Corporate,West
+98,George Mehta,Small Business,West
+99,Sam Ito,Consumer,West
+100,Tara Evans,Consumer,West
+101,Diana Jones,Consumer,West
+102,Julia Khan,Corporate,North
+103,Rosa Jones,Consumer,North
+104,Nina Ito,Corporate,North
+105,Nina Evans,Corporate,North
+106,Lena Costa,Consumer,West
+107,Ivan Haddad,Corporate,East
+108,Sam Mehta,Consumer,North
+109,Kabir Okafor,Consumer,West
+110,Hana Mehta,Small Business,West
+111,Chen Gupta,Small Business,North
+112,Emeka Haddad,Consumer,East
+113,Chen Fischer,Consumer,West
+114,Rosa Evans,Consumer,North
+115,Julia Ito,Consumer,West
+116,Julia Costa,Corporate,West
+117,Mateo Ito,Corporate,North
+118,Julia Okafor,Consumer,North
+119,Hana Evans,Corporate,South
+120,Mateo Costa,Corporate,West
+121,Nina Haddad,Consumer,West
+122,George Costa,Consumer,South
+123,Omar Bose,Consumer,West
+124,Mateo Haddad,Small Business,North
+125,Ivan Khan,Small Business,West
+126,Ivan Gupta,Consumer,East
+127,Ben Ito,Small Business,North
+128,Tara Novak,Corporate,West
+129,Ben Novak,Consumer,West
+130,Chen Jones,Consumer,East
+131,Kabir Khan,Consumer,North
+132,Rosa Costa,Small Business,West
+133,Hana Dubois,Corporate,West
+134,Kabir Costa,Small Business,South
+135,Nina Fischer,Small Business,South
+136,George Ito,Consumer,South
+137,Sam Evans,Consumer,East
+138,Lena Bose,Consumer,South
+139,Tara Adams,Corporate,West
+140,Rosa Haddad,Small Business,West
+141,Emeka Evans,Consumer,North
+142,Julia Gupta,Corporate,West
+143,Asha Costa,Consumer,East
+144,Ben Okafor,Small Business,West
+145,Mateo Evans,Small Business,West
+146,Nina Gupta,Small Business,South
+147,Fatima Mehta,Small Business,West
+148,Priya Fischer,Small Business,West
+149,Fatima Adams,Consumer,North
+150,Tara Bose,Corporate,West
+151,Lena Dubois,Consumer,East
+152,Priya Novak,Small Business,South
+153,Asha Adams,Small Business,South
+154,Quinn Haddad,Small Business,West
+155,Ivan Ito,Small Business,North
+156,Diana Adams,Consumer,West
+157,Ivan Jones,Corporate,West
+158,Ben Mehta,Consumer,North
+159,Fatima Bose,Small Business,West
+160,Rosa Adams,Small Business,North
+161,Diana Fischer,Consumer,South
+162,Lena Fischer,Small Business,East
+163,George Fischer,Consumer,South
+164,Quinn Evans,Consumer,North
+165,Quinn Jones,Corporate,West
+166,Quinn Okafor,Consumer,North
+167,Fatima Haddad,Consumer,North
+168,Tara Lopez,Consumer,West
+169,Asha Evans,Consumer,South
+170,Omar Novak,Small Business,West
+171,Lena Novak,Small Business,West
+172,Fatima Dubois,Consumer,North
+173,Emeka Bose,Corporate,North
+174,Asha Haddad,Consumer,West
+175,Chen Adams,Small Business,North
+176,Sam Lopez,Consumer,West
+177,Emeka Mehta,Small Business,South
+178,Ivan Bose,Consumer,West
+179,Asha Khan,Small Business,West
+180,Ivan Costa,Consumer,East
+181,Rosa Fischer,Small Business,South
+182,Omar Jones,Consumer,West
+183,George Okafor,Consumer,North
+184,Nina Jones,Consumer,North
+185,Sam Khan,Corporate,West
+186,Kabir Evans,Consumer,South
+187,Mateo Lopez,Corporate,East
+188,Priya Bose,Consumer,South
+189,Ivan Evans,Consumer,East
+190,Fatima Jones,Corporate,South
+191,Emeka Adams,Consumer,West
+192,Emeka Khan,Corporate,South
+193,Ben Gupta,Consumer,West
+194,Chen Dubois,Small Business,North
+195,Julia Lopez,Consumer,North
+196,Fatima Costa,Corporate,North
+197,Nina Adams,Corporate,North
+198,Omar Costa,Corporate,North
+199,Omar Fischer,Consumer,East
+200,George Gupta,Consumer,West
+201,Kabir Lopez,Corporate,North
+202,Fatima Novak,Consumer,North
+203,Quinn Bose,Consumer,South
+204,George Bose,Small Business,West
+205,Julia Dubois,Corporate,West
+206,Diana Gupta,Consumer,East
+207,Fatima Khan,Consumer,North
+208,Nina Okafor,Consumer,North
+209,Rosa Mehta,Consumer,North
+210,Lena Mehta,Consumer,North
+211,Emeka Gupta,Consumer,North
+212,Tara Okafor,Consumer,North
+213,Tara Dubois,Small Business,East
+214,Chen Bose,Corporate,North
+215,Omar Adams,Small Business,West
+216,Julia Novak,Corporate,East
+217,Omar Mehta,Consumer,West
+218,Kabir Haddad,Consumer,North
+219,Kabir Bose,Consumer,West
+220,Rosa Lopez,Consumer,South
+221,Kabir Gupta,Consumer,West
+222,Sam Fischer,Corporate,East
+223,George Jones,Corporate,South
+224,Ivan Okafor,Consumer,South
+225,Asha Jones,Consumer,North
+226,Priya Costa,Consumer,North
+227,Sam Bose,Consumer,West
+228,Sam Adams,Small Business,South
+229,Ivan Lopez,Corporate,West
+230,Chen Mehta,Consumer,South
+231,Nina Mehta,Consumer,North
+232,Emeka Fischer,Consumer,East
+233,Ivan Mehta,Corporate,North
+234,Priya Lopez,Consumer,North
+235,Omar Haddad,Small Business,East
+236,Priya Dubois,Corporate,South
+237,Rosa Bose,Corporate,West
+238,Diana Bose,Consumer,North
+239,Quinn Dubois,Consumer,West
+240,Priya Haddad,Consumer,East
+241,Mateo Jones,Consumer,West
+242,Sam Okafor,Consumer,North
+243,Hana Adams,Small Business,East
+244,Kabir Dubois,Consumer,South
+245,Julia Evans,Consumer,South
+246,Hana Ito,Corporate,West
+247,Priya Ito,Consumer,West
+248,Ben Lopez,Corporate,South
+249,Rosa Okafor,Consumer,East
+250,Asha Gupta,Consumer,East
